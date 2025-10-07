@@ -8,32 +8,37 @@
 import UIKit
 
 class ViewController: UIViewController {
+    
+    
+    //var
+    
+    
+    
+    
+    
+    
+    
+    //widgets
+       
+    @IBOutlet weak var mSlider: UISlider!
+    @IBOutlet weak var randomValueLabel: UILabel!
+    @IBOutlet weak var scoreValueLabel: UILabel!
+    @IBOutlet weak var roundValueLabel: UILabel!
+    
+    
 
     override func viewDidLoad() {
         super.viewDidLoad()
         // Do any additional setup after loading the view.
     }
     
-    // Le label qui affiche le nombre cible à atteindre (le gros nombre en haut)
-    @IBOutlet var targetLabel: UILabel!
+ // functions
     
-    // Le slider que l'utilisateur bouge pour choisir un nombre
-    @IBAction func slider(_ sender: Any) {
-    }
     
-    // Le label qui affiche le numéro du round actuel
-    @IBOutlet var round: UILabel!
+    //IBActions
     
-    // Le label qui affiche le score actuel du joueur
-    @IBOutlet var score: UILabel!
     
-    // Cette fonction s'exécute quand on appuie sur le bouton de retour (Start Over)
-    @IBAction func returnButton(_ sender: Any) {
-    }
     
-    // Cette fonction s'exécute quand on appuie sur le bouton "Hit Me!"
-    @IBAction func hitMeButton(_ sender: Any) {
-    }
     
     
 }

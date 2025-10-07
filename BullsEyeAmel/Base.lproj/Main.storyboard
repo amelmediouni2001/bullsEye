@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="22155" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
+<document type="com.apple.InterfaceBuilder3.CocoaTouch.Storyboard.XIB" version="3.0" toolsVersion="21507" targetRuntime="iOS.CocoaTouch" propertyAccessControl="none" useAutolayout="YES" useTraitCollections="YES" useSafeAreas="YES" colorMatched="YES" initialViewController="BYZ-38-t0r">
     <device id="retina6_12" orientation="landscape" appearance="light"/>
     <dependencies>
-        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="22131"/>
+        <plugIn identifier="com.apple.InterfaceBuilder.IBCocoaTouchPlugin" version="21505"/>
         <capability name="Safe area layout guides" minToolsVersion="9.0"/>
         <capability name="documents saved in the Xcode 8 format" minToolsVersion="8.0"/>
     </dependencies>
@@ -15,6 +15,10 @@
                         <rect key="frame" x="0.0" y="0.0" width="852" height="393"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Background.png" translatesAutoresizingMaskIntoConstraints="NO" id="D8E-cM-epz">
+                                <rect key="frame" x="-22" y="0.0" width="874" height="393"/>
+                                <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
+                            </imageView>
                             <button opaque="NO" contentMode="scaleToFill" fixedFrame="YES" contentHorizontalAlignment="center" contentVerticalAlignment="center" buttonType="system" lineBreakMode="middleTruncation" translatesAutoresizingMaskIntoConstraints="NO" id="MM2-Ja-LRK">
                                 <rect key="frame" x="87" y="310" width="42" height="38"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
@@ -108,8 +112,12 @@
                         <color key="backgroundColor" red="0.59829042776666508" green="0.4453672607770009" blue="0.27435249797204675" alpha="1" colorSpace="custom" customColorSpace="displayP3"/>
                     </view>
                     <connections>
+                        <outlet property="mSlider" destination="xkG-gO-V7z" id="k1E-6U-VqW"/>
+                        <outlet property="randomValueLabel" destination="Igf-yQ-4I0" id="EvJ-dh-1nS"/>
                         <outlet property="round" destination="RgC-V0-4sd" id="Pvj-xI-gFJ"/>
+                        <outlet property="roundValueLabel" destination="RgC-V0-4sd" id="nFh-M1-9ac"/>
                         <outlet property="score" destination="tOM-qW-qrb" id="s1L-D3-0LM"/>
+                        <outlet property="scoreValueLabel" destination="tOM-qW-qrb" id="fNA-4u-jOB"/>
                         <outlet property="target" destination="Igf-yQ-4I0" id="X87-y3-8tR"/>
                     </connections>
                 </viewController>
@@ -119,6 +127,7 @@
         </scene>
     </scenes>
     <resources>
+        <image name="Background.png" width="568" height="320"/>
         <image name="Button-Normal.png" width="100" height="37"/>
         <image name="SmallButton.png" width="32" height="32"/>
         <image name="StartOverIcon.png" width="20" height="20"/>
