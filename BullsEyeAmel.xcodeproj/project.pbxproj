@@ -14,15 +14,6 @@
 		9A2E90CB2E943F0400C97403 /* BullsEyeAmel.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = 9A2E90C92E943F0400C97403 /* BullsEyeAmel.xcdatamodeld */; };
 		9A2E90CD2E943F0500C97403 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90CC2E943F0500C97403 /* Assets.xcassets */; };
 		9A2E90D02E943F0500C97403 /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90CE2E943F0500C97403 /* LaunchScreen.storyboard */; };
-		9A2E90E02E9449EC00C97403 /* Icon-180.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90D72E9449EB00C97403 /* Icon-180.png */; };
-		9A2E90E12E9449EC00C97403 /* SliderTrackLeft@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90D82E9449EB00C97403 /* SliderTrackLeft@2x.png */; };
-		9A2E90E22E9449EC00C97403 /* SmallButton@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90D92E9449EB00C97403 /* SmallButton@2x.png */; };
-		9A2E90E32E9449EC00C97403 /* StartOverIcon@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90DA2E9449EB00C97403 /* StartOverIcon@2x.png */; };
-		9A2E90E42E9449EC00C97403 /* SliderThumb-Highlighted@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90DB2E9449EC00C97403 /* SliderThumb-Highlighted@2x.png */; };
-		9A2E90E52E9449EC00C97403 /* Button-Normal@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90DC2E9449EC00C97403 /* Button-Normal@2x.png */; };
-		9A2E90E62E9449EC00C97403 /* Background@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90DD2E9449EC00C97403 /* Background@2x.png */; };
-		9A2E90E72E9449EC00C97403 /* Button-Highlighted@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90DE2E9449EC00C97403 /* Button-Highlighted@2x.png */; };
-		9A2E90E82E9449EC00C97403 /* SliderTrackRight@2x.png in Resources */ = {isa = PBXBuildFile; fileRef = 9A2E90DF2E9449EC00C97403 /* SliderTrackRight@2x.png */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -35,15 +26,6 @@
 		9A2E90CC2E943F0500C97403 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		9A2E90CF2E943F0500C97403 /* Base */ = {isa = PBXFileReference; lastKnownFileType = file.storyboard; name = Base; path = Base.lproj/LaunchScreen.storyboard; sourceTree = "<group>"; };
 		9A2E90D12E943F0500C97403 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
-		9A2E90D72E9449EB00C97403 /* Icon-180.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Icon-180.png"; sourceTree = "<group>"; };
-		9A2E90D82E9449EB00C97403 /* SliderTrackLeft@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SliderTrackLeft@2x.png"; sourceTree = "<group>"; };
-		9A2E90D92E9449EB00C97403 /* SmallButton@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SmallButton@2x.png"; sourceTree = "<group>"; };
-		9A2E90DA2E9449EB00C97403 /* StartOverIcon@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "StartOverIcon@2x.png"; sourceTree = "<group>"; };
-		9A2E90DB2E9449EC00C97403 /* SliderThumb-Highlighted@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SliderThumb-Highlighted@2x.png"; sourceTree = "<group>"; };
-		9A2E90DC2E9449EC00C97403 /* Button-Normal@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Button-Normal@2x.png"; sourceTree = "<group>"; };
-		9A2E90DD2E9449EC00C97403 /* Background@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Background@2x.png"; sourceTree = "<group>"; };
-		9A2E90DE2E9449EC00C97403 /* Button-Highlighted@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "Button-Highlighted@2x.png"; sourceTree = "<group>"; };
-		9A2E90DF2E9449EC00C97403 /* SliderTrackRight@2x.png */ = {isa = PBXFileReference; lastKnownFileType = image.png; path = "SliderTrackRight@2x.png"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -81,15 +63,6 @@
 				9A2E90C42E943F0400C97403 /* ViewController.swift */,
 				9A2E90C62E943F0400C97403 /* Main.storyboard */,
 				9A2E90CC2E943F0500C97403 /* Assets.xcassets */,
-				9A2E90DD2E9449EC00C97403 /* Background@2x.png */,
-				9A2E90DE2E9449EC00C97403 /* Button-Highlighted@2x.png */,
-				9A2E90DC2E9449EC00C97403 /* Button-Normal@2x.png */,
-				9A2E90D72E9449EB00C97403 /* Icon-180.png */,
-				9A2E90DB2E9449EC00C97403 /* SliderThumb-Highlighted@2x.png */,
-				9A2E90D82E9449EB00C97403 /* SliderTrackLeft@2x.png */,
-				9A2E90DF2E9449EC00C97403 /* SliderTrackRight@2x.png */,
-				9A2E90D92E9449EB00C97403 /* SmallButton@2x.png */,
-				9A2E90DA2E9449EB00C97403 /* StartOverIcon@2x.png */,
 				9A2E90CE2E943F0500C97403 /* LaunchScreen.storyboard */,
 				9A2E90D12E943F0500C97403 /* Info.plist */,
 				9A2E90C92E943F0400C97403 /* BullsEyeAmel.xcdatamodeld */,
@@ -156,16 +129,7 @@
 			buildActionMask = 2147483647;
 			files = (
 				9A2E90D02E943F0500C97403 /* LaunchScreen.storyboard in Resources */,
-				9A2E90E12E9449EC00C97403 /* SliderTrackLeft@2x.png in Resources */,
-				9A2E90E32E9449EC00C97403 /* StartOverIcon@2x.png in Resources */,
-				9A2E90E72E9449EC00C97403 /* Button-Highlighted@2x.png in Resources */,
-				9A2E90E52E9449EC00C97403 /* Button-Normal@2x.png in Resources */,
-				9A2E90E22E9449EC00C97403 /* SmallButton@2x.png in Resources */,
-				9A2E90E42E9449EC00C97403 /* SliderThumb-Highlighted@2x.png in Resources */,
 				9A2E90CD2E943F0500C97403 /* Assets.xcassets in Resources */,
-				9A2E90E02E9449EC00C97403 /* Icon-180.png in Resources */,
-				9A2E90E62E9449EC00C97403 /* Background@2x.png in Resources */,
-				9A2E90E82E9449EC00C97403 /* SliderTrackRight@2x.png in Resources */,
 				9A2E90C82E943F0400C97403 /* Main.storyboard in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;

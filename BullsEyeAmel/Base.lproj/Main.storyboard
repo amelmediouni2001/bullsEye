@@ -15,7 +15,7 @@
                         <rect key="frame" x="0.0" y="0.0" width="852" height="393"/>
                         <autoresizingMask key="autoresizingMask" widthSizable="YES" heightSizable="YES"/>
                         <subviews>
-                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Background.png" translatesAutoresizingMaskIntoConstraints="NO" id="D8E-cM-epz">
+                            <imageView clipsSubviews="YES" userInteractionEnabled="NO" contentMode="scaleAspectFill" horizontalHuggingPriority="251" verticalHuggingPriority="251" fixedFrame="YES" image="Background" translatesAutoresizingMaskIntoConstraints="NO" id="D8E-cM-epz">
                                 <rect key="frame" x="-22" y="0.0" width="874" height="393"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                             </imageView>
@@ -23,11 +23,12 @@
                                 <rect key="frame" x="87" y="310" width="42" height="38"/>
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
-                                <buttonConfiguration key="configuration" style="plain" image="StartOverIcon.png" title="">
-                                    <backgroundConfiguration key="background" image="SmallButton.png"/>
+                                <buttonConfiguration key="configuration" style="plain" image="StartOverIcon" title="">
+                                    <backgroundConfiguration key="background" image="SmallButton"/>
                                     <directionalEdgeInsets key="contentInsets" top="0.0" leading="0.0" bottom="0.0" trailing="0.0"/>
                                 </buttonConfiguration>
                                 <connections>
+                                    <action selector="resetGameAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="0CL-sx-Rtv"/>
                                     <action selector="returnButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="XcR-Ny-v49"/>
                                 </connections>
                             </button>
@@ -78,10 +79,11 @@
                                 <autoresizingMask key="autoresizingMask" flexibleMaxX="YES" flexibleMaxY="YES"/>
                                 <state key="normal" title="Button"/>
                                 <buttonConfiguration key="configuration" style="plain" title="Hit me  !">
-                                    <backgroundConfiguration key="background" image="Button-Normal.png"/>
+                                    <backgroundConfiguration key="background" image="Button-Normal"/>
                                     <color key="baseForegroundColor" systemColor="viewFlipsideBackgroundColor"/>
                                 </buttonConfiguration>
                                 <connections>
+                                    <action selector="hitMeAction:" destination="BYZ-38-t0r" eventType="touchUpInside" id="UUa-AH-4og"/>
                                     <action selector="hitMeButton:" destination="BYZ-38-t0r" eventType="touchUpInside" id="hE1-li-4hs"/>
                                 </connections>
                             </button>
@@ -127,10 +129,10 @@
         </scene>
     </scenes>
     <resources>
-        <image name="Background.png" width="568" height="320"/>
-        <image name="Button-Normal.png" width="100" height="37"/>
-        <image name="SmallButton.png" width="32" height="32"/>
-        <image name="StartOverIcon.png" width="20" height="20"/>
+        <image name="Background" width="568" height="320"/>
+        <image name="Button-Normal" width="100" height="37"/>
+        <image name="SmallButton" width="32" height="32"/>
+        <image name="StartOverIcon" width="20" height="20"/>
         <systemColor name="viewFlipsideBackgroundColor">
             <color red="0.12156862745098039" green="0.12941176470588237" blue="0.14117647058823529" alpha="1" colorSpace="custom" customColorSpace="sRGB"/>
         </systemColor>
