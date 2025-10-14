@@ -16,9 +16,7 @@ class ViewController: UIViewController {
     var random = 0
     
     
-    
-    
-    
+     
     
     //widgets
     
@@ -56,20 +54,50 @@ class ViewController: UIViewController {
         
         
         
-        
     }
     
     func playGame(){
         
-        let diff = abs(Int(mSlider.value.round()) - random)
+        let diff = abs(Int(mSlider.value.rounded()) - random)
         
+        if diff == 0 {
+            score += 100
+            promptAlert(titre: "Good!", message: "Bull's eye")
+            
+        }else if diff <= 5 {
+            
+            score += 50
+            promptAlert(titre: "Close", message: "Try again")
+
+        }else {
+            
+            promptAlert(titre: "Failed!", message: "Not even close")
+
+        }
         
-        
-        
-        
+        updateLabels()
         
     }
     
+    func updateLabels(){
+        round += 1
+        random = generateRandom()
+        
+        scoreValueLabel.text = String(score)
+        roundValueLabel.text = String(round)
+        randomValueLabel.text = String(random)
+        
+        mSlider.value = 50
+    }
+    
+    func promptAlert(titre: String, message: String) {
+        
+        let alert = UIAlertController (title: titre, message: message, preferredStyle: .alert)
+        let action = UIAlertAction(title: "Got it !", style: .cancel, handler: nil)
+        
+        alert.addAction(action)
+        self.present(alert, animated: true)
+    }
     
     
     
